@@ -1,0 +1,8 @@
+component_type,approach,key_classes,performance,use_case
+Layout,Flexbox/Grid,flex;grid;gap,Native CSS,Responsive design
+Typography,Tailwind scale,text-sm;text-base;text-lg,Font sizing,Consistent typography
+Colors,Tailwind palette,text-blue-600;bg-gray-100,Utility-first,Rapid development
+Responsive,Mobile-first,sm:;md:;lg:,Media queries,Mobile optimization
+Animations,CSS keyframes,animate-pulse;animate-spin,Hardware accelerated,Smooth effects
+Forms,Utility styling,input;focus:ring,Plain HTML,Accessible forms
+DarkMode,Class strategy,dark:,CSS variables,Theme switching

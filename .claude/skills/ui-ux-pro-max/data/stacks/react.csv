@@ -1,0 +1,9 @@
+component_type,recommended_library,bundle_size,performance_impact,use_case
+UI Components,Shadcn;Headless UI;Ant Design,0-200KB,Minimal,Accessible components
+Styling,Tailwind CSS;Styled Components,0KB-30KB,None to minimal,Styling approach
+Forms,React Hook Form;Formik,10KB,Minimal,Form validation
+State Management,Zustand;Jotai;Context API,5-20KB,Minimal overhead,App state
+Routing,React Router v6,50KB,Lazy loadable,Multi-page apps
+Data Fetching,React Query;SWR;Axios,20-40KB,Network optimization,API integration
+Animations,Framer Motion,40KB,GPU accelerated,Complex animations
+Testing,Vitest;Jest;React Testing Library,Dev only,Comprehensive,Quality assurance

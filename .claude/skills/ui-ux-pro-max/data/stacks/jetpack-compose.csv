@@ -1,0 +1,8 @@
+component_type,composable_function,state_management,recomposition,use_case
+Layouts,Column;Row;Box,remember<State>,Efficient,Screen layouts
+Buttons,Button;FloatingActionButton,onClick callback,Fine-grained,User interactions
+Text,Text;TextField,mutableStateOf,Smart recomposition,Dynamic content
+Lists,LazyColumn;LazyRow,derivedStateOf,Virtual scrolling,Long lists
+Forms,TextField;Checkbox;RadioButton,viewModel pattern,State driven,User input
+Navigation,NavController;rememberNavController,Graph management,Composable stack,App navigation
+Theming,MaterialTheme;CompositionLocal,Custom theme object,Inherited,Consistent styling

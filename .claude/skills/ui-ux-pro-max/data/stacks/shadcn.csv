@@ -1,0 +1,9 @@
+component_type,component_name,accessible,customizable,use_case
+Button,Button,ARIA roles,CSS vars,Interactions
+Input,Input,Labels required,Form focused,Data entry
+Card,Card,Semantic HTML,Full override,Content containers
+Dialog,Dialog,Trap focus,Positioning,Modals
+Dropdown,DropdownMenu,Menu role,Position flexible,Navigation
+Tabs,Tabs,ARIA selected,Tab panels,Content switching
+Table,DataTable,Semantic roles,Sorting;Filtering,Data display
+Notification,Toast,ARIA live,Auto dismiss,Feedback

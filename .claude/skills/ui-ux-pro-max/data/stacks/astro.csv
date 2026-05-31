@@ -1,0 +1,8 @@
+component_type,recommended_library,integration_level,bundle_impact,use_case
+UI Framework,Preact;React;Vue;Svelte,Partial SSR,Minimal,Island architecture
+Styling,Tailwind CSS;Astro's CSS,Component scoped,Zero runtime,Built-in support
+Forms,conform;astro-form-encoder,SSR friendly,Small,Server-side validation
+Database,Astro DB;Supabase;MongoDB,Full integration,None (backend),Data fetching
+Animations,AOS;Alpine.js,Minimal overhead,Small,Scroll-triggered
+Icons,Astro Icon integration,Zero JS,None,Inline SVG support
+State,None needed;Signals,Per-island,Minimal,Static-first approach

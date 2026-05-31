@@ -1,0 +1,8 @@
+component_type,recommended_library,reactive_syntax,bundle_impact,use_case
+UI Components,Skeleton UI;SvelteUI;Svelte Material,Scoped reactivity,Minimal,Pre-built components
+Styling,Tailwind CSS;Svelte CSS,Component scoped,Zero runtime,Built-in CSS support
+Forms,Svelte form library,Two-way binding,Small,Form handling
+Animation,Svelte animate;Motion,Native directives,Hardware accelerated,Smooth transitions
+Routing,SvelteKit;page.js,File-based,Optimized,Built-in support
+State,Svelte stores;SvelteKit,Simple stores,Minimal,Reactive declarations
+Database,SvelteKit adapters,Server hooks,Backend only,Data layer

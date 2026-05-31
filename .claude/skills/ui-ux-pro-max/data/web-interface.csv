@@ -1,0 +1,8 @@
+interface_type,key_components,interaction_pattern,accessibility_focus,best_use
+CRUD Application,Forms;Tables;Dialogs;Validation,Click;type;confirm,Keyboard navigation;ARIA,Internal tools;admin panels
+Dashboard,Charts;Widgets;KPIs;Real-time updates,Scan;click;hover,Color contrast;labels,Analytics;monitoring
+E-commerce,Product gallery;Cart;Checkout;Reviews,Browse;filter;add;pay,Images alt text;forms,Selling products
+Social Platform,Feed;Compose;Comments;Share,Scroll;like;comment;follow,Focus management;threads,Community building
+Search Experience,Input;Results;Filters;Pagination,Type;scan;refine;navigate,Input autocomplete;labels,Information finding
+Content Site,Articles;Comments;Navigation;Search,Read;scroll;click;search,Heading structure;contrast,Publishing content
+Realtime App,Messages;Notifications;Updates;Presence,Send;receive;react;type,Live regions;focus,Chat;collaboration

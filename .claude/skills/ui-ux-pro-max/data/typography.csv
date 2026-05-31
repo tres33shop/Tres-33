@@ -1,0 +1,8 @@
+font_category,recommended_fonts,use_case,web_safe,pairing_tips
+Serif,Georgia;Garamond;Merriweather,Editorial;luxury;classic,Some,Pair with sans-serif
+Sans-Serif,Inter;Roboto;Helvetica,Modern;clean;readable,Most,Primary for apps
+Monospace,JetBrains Mono;Fira Code,Code;technical;data,All,For code blocks
+Display,Playfair Display;Montserrat,Headlines;brands,Limited,Use sparingly
+Readability,Open Sans;Lato,Body text;forms,Most,Min 16px mobile
+Handwriting,Caveat;Pacifico,Friendly;casual;creative,Limited,Accent only
+SystemFont,-apple-system;Segoe UI,Native;fast;accessible,All,Default choice

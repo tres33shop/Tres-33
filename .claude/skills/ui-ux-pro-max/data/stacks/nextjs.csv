@@ -1,0 +1,9 @@
+component_type,recommended_library,app_router_support,bundle_size,use_case
+UI Components,Shadcn;Headless UI;Material-UI,Full support,Variable,Accessible components
+Styling,Tailwind CSS;CSS Modules;Emotion,Native support,Minimal overhead,Styling approach
+Forms,React Hook Form;Formik;conform,Full support,Small,Validation & submission
+Database,Prisma;Supabase;MongoDB,Server components,None (backend),Data layer
+Auth,NextAuth.js;Auth0;Clerk,App Router ready,Variable,Authentication
+Animations,Framer Motion;React Spring,Full support,50-100KB,Complex animations
+Caching,Next.js Image;ISR;Revalidation,Built-in,None,Performance optimization
+API Routes,Route handlers,App Router,Native,Backend API

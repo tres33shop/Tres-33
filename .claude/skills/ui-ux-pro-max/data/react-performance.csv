@@ -1,0 +1,9 @@
+optimization,impact,implementation,trade_offs,best_for
+Code Splitting,High,React.lazy + Suspense,Added complexity,Large apps
+Memoization,Medium,useMemo;useCallback;memo(),Memory overhead,Heavy computations
+Virtual Lists,High,react-window;react-virtualized,Learning curve,Long lists
+Lazy Loading,High,IntersectionObserver;next/image,Initial setup,Off-screen content
+Image Optimization,High,WebP;Next.js Image;srcSet,Format support,Image-heavy sites
+Bundle Analysis,Medium,webpack-bundle-analyzer,Setup required,Build optimization
+SSR/SSG,High,Next.js;Remix,Complexity,SEO-critical pages
+Request Batching,Medium,Apollo;React Query,Setup overhead,API-heavy apps

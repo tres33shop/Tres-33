@@ -1,0 +1,9 @@
+guideline,principle,implementation,metric,best_practice
+Accessibility,WCAG AA minimum,Keyboard navigation;screen readers,4.5:1 contrast ratio,Include everyone
+Mobile First,Design for smallest screen,Touch targets 44x44px;readable text,Mobile conversion,Expand for larger screens
+LoadingStates,Reduce perceived wait,Spinners;progress bars;skeletons,Feels 2x faster,Prevents user frustration
+ErrorHandling,Guide error recovery,Clear messages;suggestions;undo,Reduced support tickets,Helpful not blaming
+Feedback,Immediate user confirmation,Toast;sound;haptic;state change,<100ms perceived latency,Feels responsive
+Consistency,Predictable experience,Reuse patterns;colors;terminology,Lower learning curve,Easier navigation
+Scannability,Quick information finding,Clear headings;bullets;visual breaks,80% read headlines,Faster decisions
+Mobile Optimization,Touch-friendly interface,Tap targets;swipe gestures;readable fonts,Mobile usage >50%,Critical for modern web

@@ -1,0 +1,8 @@
+component_type,recommended_library,platform_support,performance,use_case
+UI Widgets,React Native built-in,iOS;Android,Native,Cross-platform apps
+State Management,Redux;Zustand;Recoil,Native support,Excellent,App-wide state
+Navigation,React Navigation;Native Stack,Both platforms,Smooth,Screen transitions
+Database,Realm;WatermelonDB;SQLite,Native drivers,Fast,Local persistence
+Styling,StyleSheet;Tamagui,Hot reload,Fast,Component styling
+Forms,React Hook Form;Formik,Touch optimized,Good,User input
+Images,Image;FastImage;react-native-cached-image,Memory efficient,Fast,Image optimization

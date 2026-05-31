@@ -1,0 +1,9 @@
+component_type,recommended_library,ssr_compatible,bundle_size,use_case
+UI Framework,Vuetify;Bootstrap Vue;Buefy,Full support,Variable,Component library
+Styling,Tailwind CSS;Sass/SCSS,Native,Minimal,Styling strategy
+Forms,Vuelidate;VeeValidate,Full support,Small,Validation system
+Database,Strapi;Firebase;Supabase,Async data,None (backend),Content management
+Auth,Auth0;Firebase Auth,Middleware ready,Variable,User authentication
+Animations,Vue Transition;Framer Vue,SSR support,Small,Page transitions
+State,Vuex;Pinia,Full SSR support,Small,State management
+SEO,Nuxt Meta;vue-gtag,Built-in,None,Meta tags

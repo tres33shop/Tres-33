@@ -1,0 +1,8 @@
+style_approach,use_case,learning_curve,performance,flexibility
+Tailwind CSS,Utility-first rapid development,Medium,Zero runtime,Highly flexible
+CSS Modules,Component-scoped styling,Low,Native CSS,Good isolation
+CSS-in-JS,Dynamic styling;themes,High,Runtime overhead,Maximum flexibility
+BEM Methodology,Large scale projects,Medium,Native CSS,Clear naming
+SASS/SCSS,Variables;mixins;nesting,Medium,Compile time,Professional workflows
+Atomic CSS,Minimal CSS output,High,Excellent,Very specific
+Shadow DOM,Style encapsulation,High,Perfect isolation,Component boundaries

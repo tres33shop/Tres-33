@@ -1,0 +1,8 @@
+component_type,recommended_library,composition_api,bundle_size,use_case
+UI Components,Vue Material;Quasar;Element Plus,Full support,Variable,Pre-built components
+Styling,Tailwind CSS;Sass,Scoped styles,Minimal,Styling approach
+Forms,VeeValidate;Vuelidate,Reactive forms,10-20KB,Validation system
+State,Pinia;Vuex,Composable stores,5-15KB,State management
+Routing,Vue Router 4,Navigation composable,40KB,Multi-page apps
+Data Fetching,Axios;Fetch;TanStack Query,Lifecycle hooks,20-40KB,API integration
+Animations,Vue Transition;Framer Vue,Native support,Minimal,Page transitions

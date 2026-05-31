@@ -1,0 +1,8 @@
+color_type,primary_use,hex_codes,wcag_contrast,mood
+Neutral,Backgrounds & text,#FFFFFF;#F5F5F5;#333333;#666666,4.5:1 - 7:1,Professional
+Blue,Trust & reliability,#007AFF;#0051BA;#E3F2FD,4.5:1 - 7:1,Calm
+Green,Success & growth,#34C759;#00AA00;#E8F5E9,4.5:1 - 7:1,Positive
+Red,Errors & alerts,#FF3B30;#D32F2F;#FFEBEE,4.5:1 - 7:1,Urgent
+Orange,Warnings,#FF9500;#F57C00;#FFF3E0,4.5:1 - 7:1,Caution
+Purple,Premium & creative,#AF52DE;#6A1B9A;#F3E5F5,4.5:1 - 7:1,Inspiring
+Gray,Disabled & secondary,#999999;#CCCCCC;#EEEEEE,3:1 - 4.5:1,Neutral

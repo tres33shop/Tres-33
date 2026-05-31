@@ -1,0 +1,8 @@
+principle,explanation,implementation,example,benefit
+Contrast,Distinguish important elements,Color;size;weight;position,Primary action darker than secondary,Clear visual hierarchy
+Alignment,Organize visual structure,Grid;consistent spacing,Items aligned to left edge,Professional appearance
+Repetition,Create consistency;familiarity,Reuse colors;fonts;styles,Button style appears throughout,Cognitive ease
+Proximity,Group related content,Whitespace;containers;sections,Form fields grouped by topic,Logical relationships
+Whitespace,Provide visual breathing room,Padding;margins;line-height,Generous spacing around text,Reduced cognitive load
+Typography,Establish hierarchy;readability,Font sizes;weights;colors,Headings 2x larger than body,Clear information structure
+Consistency,Meet user expectations,Standard patterns;conventions,Menu structure same across app,Learned behavior

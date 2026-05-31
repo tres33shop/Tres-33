@@ -1,0 +1,8 @@
+icon_library,framework_support,icon_count,use_cases,bundle_size,customization
+Heroicons,React;Vue;Svelte,292,UI controls & navigation,12KB,SVG native
+FeatherIcons,All frameworks,287,Minimal design needs,8KB,Stroke width
+FontAwesome,All,2000+,Comprehensive coverage,200KB,Multiple weights
+MaterialIcons,React;Angular;Flutter,5000+,Material Design apps,Variable,Design tokens
+Tabler Icons,React;Vue;Svelte,4500+,Modern dashboard apps,50KB,Customizable stroke
+Ionicons,React;Vue;Angular,1200+,Mobile & web,80KB,Filled variants
+RemixIcon,All frameworks,3000+,Creative projects,150KB,Design tokens

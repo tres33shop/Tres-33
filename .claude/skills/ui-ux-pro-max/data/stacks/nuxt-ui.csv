@@ -1,0 +1,9 @@
+component_type,nuxt_ui_component,headless_compatible,bundle_impact,use_case
+UI Components,Nuxt UI built-in,Yes,Treeshakeable,Pre-built interfaces
+Styling,Tailwind CSS + UnoCSS,Native,Zero overhead,Utility-first styling
+Forms,UForm;Nuxt UI Form,Headless validation,Small,Form handling
+Icons,Nuxt Icon,Treeshakeable,Minimal,Icon integration
+Tables,Data Table component,Customizable,Small,Data display
+Modals,Dialog;Modal components,Full control,Minimal,Overlay interfaces
+Notifications,Toast component,Native support,Minimal,User feedback
+Dropdowns,Select;Dropdown,Accessible,Small,Selection UI

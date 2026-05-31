@@ -1,0 +1,8 @@
+component_type,swiftui_view,modifier_based,preview_support,use_case
+Layouts,VStack;HStack;ZStack,Chainable,Live preview,Screen layout
+Buttons,Button;AsyncButton,Gesture handlers,Interactive,User actions
+Text,Text;Label,Formatting modifiers,Styled preview,Typography
+Forms,Form;TextField;Picker,Binding protocol,Form preview,User input
+Lists,List;ForEach,LazyRow/Col,Dynamic preview,Content iteration
+Navigation,NavigationStack;Link,File-based,Navigation preview,Screen transitions
+Animations,withAnimation;animation(),Implicit animation,Interactive preview,Smooth effects

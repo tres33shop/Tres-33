@@ -1,0 +1,6 @@
+product_type,layout_pattern,key_components,image_considerations,conversion_factors
+Physical Product,Gallery + Details,Images;Title;Price;Specs;Reviews,Multiple angles;Zoom capability;Mobile optimized,Clear pricing;Social proof;Fast load
+Software/SaaS,Feature showcase,Demo;Screenshots;Pricing;Security badges,Task-based flows;Annotated features;Real data,Free trial;Security info;Customer logos
+Digital Product,Preview + CTA,Preview;Sample;Description;Download link,Attractive preview;Demonstration;Quality indicators,Instant access;Sample quality;Clear process
+Service,Trust building,Team;Portfolio;Process;Contact,Team photos;Testimonials;Case studies,Personal touch;Results-focused;Professional look
+Subscription,Value clarity,Tier comparison;Benefits;FAQ;Toggle annual,Pricing comparison;Feature clarity;Value highlight,Annual savings;Free tier;Trial option

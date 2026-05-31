@@ -1,0 +1,8 @@
+chart_type,best_use,libraries,performance_tips,accessibility
+Line Chart,Time series data,Chart.js;D3.js;Recharts,Use canvas for large datasets,Provide data table alternative
+Bar Chart,Categorical comparison,Chart.js;D3.js;Recharts,Group related bars together,Use sufficient color contrast
+Pie Chart,Part-to-whole relationships,Chart.js;D3.js;Recharts;Nivo,Limit to 5 segments max,Add labels outside for clarity
+Scatter Plot,Correlation analysis,D3.js;Recharts;Nivo,Aggregate overlapping points,Annotate interesting clusters
+Heat Map,Multi-dimensional data,D3.js;Plotly;Nivo,Use efficient color scales,Provide legend with values
+Gantt Chart,Project timeline,Frappe Gantt;Dhtmlx Gantt,Cache calculations,Use high contrast colors
+Area Chart,Cumulative trends,Recharts;Chart.js;D3.js,Smooth animations carefully,Stack areas for clarity
